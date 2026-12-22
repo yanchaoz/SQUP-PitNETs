@@ -4,9 +4,19 @@ Code-only release of core reconstruction/geometry/atlas algorithms and downstrea
 analysis methods. Research data and fitted models are supplied separately and
 are **not included** here.
 
+## Reading the version 1.5 dataset
+
+Start with the [ScienceDB companion](companion/README.md) to view registered
+image windows, link instances to measurements, summarize densities, resample
+fields, or check a download. These workflows read the distributed archives.
+Only the optional atlas replay requires the separately supplied fitted parameters.
+Install the companion in its own environment; its tested TIFF reader differs
+from the one used by the core algorithms below.
+
 ## Scope
 
-- Boundary-aware 2-D instance reconstruction from binary semantic predictions.
+- Boundary-aware 2-D instance reconstruction from binary semantic predictions
+  (an earlier routine, distinct from production probability-map watershed).
 - Eight morphology features, object locations and tile-wise eligibility filters.
 - Standardised-feature consensus K-means and within-cluster prototype centres.
 - Frozen local-Mahalanobis nearest-prototype voting with external class mappings.
@@ -84,7 +94,7 @@ biological replicates. See [docs/METHODS.md](docs/METHODS.md).
 
 ## Data handling
 
-The CLI refuses to write analysis outputs inside this checkout. `.gitignore`
+The core and analysis CLIs refuse to write outputs inside this checkout. `.gitignore`
 also excludes common research input/output formats. These are safeguards, not
 a replacement for reviewing files before publishing.
 
