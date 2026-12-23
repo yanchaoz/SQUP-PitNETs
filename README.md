@@ -1,5 +1,9 @@
 # SQUP-PitNETs
 
+[![Schematic of a tiled PitNET SEM section, its granule, mitochondrial and nuclear masks, and the Python companion scripts](docs/dataset-overview.svg)](companion/walkthrough.ipynb)
+
+[Follow a granule from its measurements to the image](companion/walkthrough.ipynb) · [Choose files by task](companion/README.md) · [Full-size figure](docs/dataset-overview.svg)
+
 Code-only release of core reconstruction/geometry/atlas algorithms and downstream
 analysis methods. Research data and fitted models are supplied separately and
 are **not included** here.
