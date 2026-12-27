@@ -1,4 +1,4 @@
-# ScienceDB companion for the PitNET SEM dataset | 1.5
+# ScienceDB companion for the PitNET SEM dataset (v1.0)
 
 This folder contains code only. Keep the dataset and all outputs outside
 the repository. The data, fitted atlas parameters and segmentation checkpoints
