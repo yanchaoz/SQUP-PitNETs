@@ -1,4 +1,4 @@
-# SQUP-PitNETs
+# SQUP-PitNETs: Scalable Quantitative Ultrastructural Phenotyping of Pituitary Neuroendocrine Tumors
 
 [![Large-field SEM of 32 human pituitary specimens: multiscale images, segmentation overlays, four granule morphologies and regional density maps](docs/dataset-overview.png)](companion/walkthrough.ipynb)
 
@@ -8,7 +8,7 @@ Code-only release of core reconstruction/geometry/atlas algorithms and downstrea
 analysis methods. Research data and fitted models are supplied separately and
 are **not included** here.
 
-## Reading the version 1.5 dataset
+## Using the ScienceDB dataset (v1.0)
 
 Start with the [ScienceDB companion](companion/README.md) to view registered
 image windows, link instances to measurements, summarize densities, resample
